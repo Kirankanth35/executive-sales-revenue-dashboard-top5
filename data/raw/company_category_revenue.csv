@@ -1,0 +1,25 @@
+company,product_category,category_revenue_m,source_quality
+Walmart,Grocery & Consumables,381351.6,Modeled category allocation; annual total reconciles to official revenue
+Walmart,General Merchandise,122577.3,Modeled category allocation; annual total reconciles to official revenue
+Walmart,Health & Wellness,81718.2,Modeled category allocation; annual total reconciles to official revenue
+Walmart,Marketplace & eCommerce,61288.65,Modeled category allocation; annual total reconciles to official revenue
+Walmart,"Membership, Advertising & Other",34049.25,Modeled category allocation; annual total reconciles to official revenue
+Amazon,Online Stores,247029.0,Company-disclosed net sales group
+Amazon,Physical Stores,21215.0,Company-disclosed net sales group
+Amazon,Third-Party Seller Services,156146.0,Company-disclosed net sales group
+Amazon,Advertising Services,56214.0,Company-disclosed net sales group
+Amazon,Subscription Services,44374.0,Company-disclosed net sales group
+Amazon,AWS,107556.0,Company-disclosed net sales group
+Amazon,Other,5425.0,Company-disclosed net sales group
+Apple,iPhone,201183.0,Company-disclosed product/service category
+Apple,Mac,29984.0,Company-disclosed product/service category
+Apple,iPad,26694.0,Company-disclosed product/service category
+Apple,"Wearables, Home & Accessories",37005.0,Company-disclosed product/service category
+Apple,Services,96169.0,Company-disclosed product/service category
+Costco,Foods & Sundries,101463.0,Company-disclosed core/ancillary category
+Costco,Non-Foods,63973.0,Company-disclosed core/ancillary category
+Costco,Fresh Foods,34220.0,Company-disclosed core/ancillary category
+Costco,Warehouse Ancillary & Other,49969.0,Company-disclosed core/ancillary category
+Microsoft,Productivity & Business Processes,77728.0,Company-disclosed reportable segment
+Microsoft,Intelligent Cloud,105362.0,Company-disclosed reportable segment
+Microsoft,More Personal Computing,62032.0,Company-disclosed reportable segment

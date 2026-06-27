@@ -1,0 +1,6 @@
+customer_segment,mix_weight,base_aov,default_discount_pct
+Mass Consumer,0.39,68,0.18
+Value Shopper,0.22,54,0.14
+Premium Consumer,0.16,185,0.08
+Small Business,0.13,420,0.06
+Enterprise / Institutional,0.1,1450,0.04

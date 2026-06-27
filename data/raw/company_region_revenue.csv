@@ -1,0 +1,25 @@
+company,region,region_revenue_m,source_quality
+Walmart,North America,557622.0,Company-disclosed U.S. operations grouped as North America
+Walmart,Europe,24672.600000000002,Modeled split of company-disclosed non-U.S. operations
+Walmart,Asia Pacific,46877.94,Modeled split of company-disclosed non-U.S. operations
+Walmart,Latin America,34541.64000000001,Modeled split of company-disclosed non-U.S. operations
+Walmart,Other International,17270.820000000003,Modeled split of company-disclosed non-U.S. operations
+Amazon,North America,438015.0,Company-disclosed United States sales grouped as North America
+Amazon,Europe,78711.0,Company-disclosed Germany + UK grouped as Europe
+Amazon,Asia Pacific,27401.0,Company-disclosed Japan grouped as Asia Pacific
+Amazon,Other International,93832.0,Company-disclosed Rest of World
+Apple,North America,167045.0,Company-disclosed net sales by region
+Apple,Europe,101328.0,Company-disclosed net sales by region
+Apple,Greater China,66952.0,Company-disclosed net sales by region
+Apple,Japan,25052.0,Company-disclosed net sales by region
+Apple,Rest of Asia Pacific,30658.0,Company-disclosed net sales by region
+Costco,North America,204692.5,Modeled regional split; annual total reconciles to official net sales
+Costco,Europe,9985.0,Modeled regional split; annual total reconciles to official net sales
+Costco,Asia Pacific,17473.75,Modeled regional split; annual total reconciles to official net sales
+Costco,Latin America,7488.75,Modeled regional split; annual total reconciles to official net sales
+Costco,Other International,9985.0,Modeled regional split; annual total reconciles to official net sales
+Microsoft,North America,127463.44,Modeled regional split; annual total reconciles to official revenue
+Microsoft,Europe,63731.72,Modeled regional split; annual total reconciles to official revenue
+Microsoft,Asia Pacific,39219.520000000004,Modeled regional split; annual total reconciles to official revenue
+Microsoft,Latin America,9804.880000000001,Modeled regional split; annual total reconciles to official revenue
+Microsoft,Other International,4902.4400000000005,Modeled regional split; annual total reconciles to official revenue

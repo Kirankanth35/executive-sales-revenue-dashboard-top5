@@ -1,0 +1,21 @@
+company,priority,recommendation,business_impact,metric_focus
+Amazon,P1,Protect and expand high-margin Advertising Services revenue; it delivers the strongest modeled gross margin for Amazon.,Margin expansion,Gross margin %
+Amazon,P2,Review discounting in the 18-25% bucket; margins are lowest in this bucket and should require approval or targeted ROI validation.,Profit leakage reduction,Discount impact on profit
+Amazon,P3,"Use North America as the benchmark operating model, then identify transferable category and segment practices for lower-performing regions.",Regional performance improvement,Revenue by region
+Amazon,P4,Investigate low-margin Online Stores drivers and separate strategic traffic-building products from avoidable margin drag.,Category portfolio optimization,Top/bottom product profitability
+Apple,P1,Protect and expand high-margin Services revenue; it delivers the strongest modeled gross margin for Apple.,Margin expansion,Gross margin %
+Apple,P2,Review discounting in the 18-25% bucket; margins are lowest in this bucket and should require approval or targeted ROI validation.,Profit leakage reduction,Discount impact on profit
+Apple,P3,"Use North America as the benchmark operating model, then identify transferable category and segment practices for lower-performing regions.",Regional performance improvement,Revenue by region
+Apple,P4,Investigate low-margin Mac drivers and separate strategic traffic-building products from avoidable margin drag.,Category portfolio optimization,Top/bottom product profitability
+Costco,P1,Protect and expand high-margin Warehouse Ancillary & Other revenue; it delivers the strongest modeled gross margin for Costco.,Margin expansion,Gross margin %
+Costco,P2,Review discounting in the 25%+ bucket; margins are lowest in this bucket and should require approval or targeted ROI validation.,Profit leakage reduction,Discount impact on profit
+Costco,P3,"Use North America as the benchmark operating model, then identify transferable category and segment practices for lower-performing regions.",Regional performance improvement,Revenue by region
+Costco,P4,Investigate low-margin Foods & Sundries drivers and separate strategic traffic-building products from avoidable margin drag.,Category portfolio optimization,Top/bottom product profitability
+Microsoft,P1,Protect and expand high-margin Productivity & Business Processes revenue; it delivers the strongest modeled gross margin for Microsoft.,Margin expansion,Gross margin %
+Microsoft,P2,Review discounting in the 25%+ bucket; margins are lowest in this bucket and should require approval or targeted ROI validation.,Profit leakage reduction,Discount impact on profit
+Microsoft,P3,"Use North America as the benchmark operating model, then identify transferable category and segment practices for lower-performing regions.",Regional performance improvement,Revenue by region
+Microsoft,P4,Investigate low-margin More Personal Computing drivers and separate strategic traffic-building products from avoidable margin drag.,Category portfolio optimization,Top/bottom product profitability
+Walmart,P1,"Protect and expand high-margin Membership, Advertising & Other revenue; it delivers the strongest modeled gross margin for Walmart.",Margin expansion,Gross margin %
+Walmart,P2,Review discounting in the 0-3% bucket; margins are lowest in this bucket and should require approval or targeted ROI validation.,Profit leakage reduction,Discount impact on profit
+Walmart,P3,"Use North America as the benchmark operating model, then identify transferable category and segment practices for lower-performing regions.",Regional performance improvement,Revenue by region
+Walmart,P4,Investigate low-margin Grocery & Consumables drivers and separate strategic traffic-building products from avoidable margin drag.,Category portfolio optimization,Top/bottom product profitability

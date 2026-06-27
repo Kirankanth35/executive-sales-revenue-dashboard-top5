@@ -1,0 +1,6 @@
+assumption_type,description
+Data accuracy rule,"Official annual revenue, gross profit, operating income, and net income are preserved as audited anchors wherever possible."
+Modeled layer,"Orders, AOV, customer count, customer segment, discount, product-level sales, and monthly allocation are synthetic business-intelligence modeling outputs for portfolio demonstration."
+Rounding,All financials are in USD millions; modeled rows reconcile to official revenue by company after final scaling.
+Discount analysis,Discount impact is modeled as a business scenario using discount buckets and gross-margin estimates; it should not be interpreted as company-disclosed promotional data.
+Power BI/Tableau readiness,CSV extracts are star-schema friendly and can be imported directly into Power BI or Tableau.

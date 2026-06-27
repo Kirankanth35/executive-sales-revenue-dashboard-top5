@@ -1,0 +1,13 @@
+project_name: executive_sales_revenue_dashboard_top5
+currency: USD
+financial_unit: millions
+companies:
+  - Walmart
+  - Amazon
+  - Apple
+  - Costco
+  - Microsoft
+important_note: >
+  Official annual financials are sourced from annual reports. Orders, AOV,
+  customer counts, discounts, monthly trends, and product-level details are modeled
+  and reconciled to official revenue and gross profit anchors.
